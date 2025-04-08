@@ -81,7 +81,7 @@ function encontrarPareja(arr) {
 
     while (siguiente < arr.length) {
 
-        const firstLetters = invitados.map(str => str[0]);
+        const firstLetters = invitados.map(str => str[0]); // Extract the first letter of each string
 
          if (firstLetters[inicio]===firstLetters[siguiente]){
             return [invitados[inicio], invitados[siguiente]];
