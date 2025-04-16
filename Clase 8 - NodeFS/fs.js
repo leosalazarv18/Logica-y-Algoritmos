@@ -18,3 +18,11 @@ fs.appendFile('mynewfile1.txt', 'Hello content!', function (err) {
     if (err) throw err;
     console.log('File deleted!');
   });
+
+
+// ### Pistas para Resolver el Proyecto ###
+// Formato del archivo `notas.json`:
+[
+  { "titulo": "Compras", "contenido": "Comprar leche y pan." },
+  { "titulo": "Trabajo", "contenido": "Terminar reporte semanal." }
+]
